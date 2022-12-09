@@ -6,6 +6,9 @@ set(CMAKE_CXX_STANDARD 17)
 
 pico_sdk_init()
 
+# Add compiler definitions
+add_compile_definitions(LOG_LEVEL=${LOG_LEVEL})
+
 # Add top-level source and header files
 file(GLOB SOURCES
   "*.c"

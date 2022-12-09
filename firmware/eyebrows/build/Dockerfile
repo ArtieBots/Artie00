@@ -1,7 +1,4 @@
 # docker build -f Dockerfile -t artie-eyebrows:$(git log --format="%h" -n 1) ..
-ARG BUILD_TYPE=Debug
-ARG LOG_LEVEL=INFO
-
 FROM ubuntu:latest
 
 RUN apt-get update && apt-get install -y \
@@ -31,6 +28,9 @@ ENV PICO_SDK_PATH=/pico/pico-sdk
 
 COPY ./src /pico/src
 WORKDIR /pico/src/build
+
+ARG BUILD_TYPE=Debug
+ARG LOG_LEVEL=INFO
 RUN cmake -DCMAKE_BUILD_TYPE=${BUILD_TYPE} -DLOG_LEVEL=${LOG_LEVEL} .. && make -j4
 
 CMD [ "/bin/bash", "-c", "echo 'build artifacts are located in /pico/src/build/' && sleep infinity" ]
