@@ -2,6 +2,8 @@
 
 Some parts just can't be built :disappointed:
 
+**This BOM is super out of date and will be updated**
+
 Here's the list of things you have to buy for Artie00. Locate the release you are building in this file.
 The first release is Artie Aardvark.
 

@@ -1,5 +1,8 @@
 # Artie00
 
+**Artie00 is in significant flux right now and will change dramatically from what's in this repo right now**
+See the [research roadmap](https://github.com/ArtieBots/Artie/blob/main/docs/research-roadmap.md).
+
 Artie00 - an Artie that simulates a newborn infant.
 
 Everything specific to Artie00: its hardware manifest, bill of materials, MCU
@@ -13,14 +16,8 @@ firmware, user-space drivers, electrical schematics, and the Helm chart that dep
   [HW-LICENSE](./HW-LICENSE)
 - `deploy/artie00/` - the Helm chart
 
-## About Artie
+## About the Artie Project
 
-Artie is an open source developmental robotics platform. The documentation,
-the getting started guide and the architecture overview live in the main
+The Artie Project is an open source developmental robotics platform, research effort, and reference robot.
+The documentation, the getting started guide, and the architecture overview live in the main
 repository: https://github.com/ArtieBots/Artie
-
-This repository was split out of that one; its history is preserved.
-
----
-
-This version of Artie is a robot that simulates a newborn infant.
