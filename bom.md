@@ -11,11 +11,11 @@ The first release is Artie Aardvark.
 
 ### Controller Module
 
-Electrical schematics and datasheets found here: [controller-module](../../electrical-schematics/controller-module/REVISIONS.md)
+Electrical schematics and datasheets found here: [controller-module](./electrical-schematics/controller-module/REVISIONS.md)
 
 * [Raspberry Pi 4B](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/)
 * [Micro SD Card](https://www.adafruit.com/product/2693) - You just need one that is > 4 GB in size.
-* [Circuit Board](../../electrical-schematics/controller-module/REVISIONS.md) - see [procuring the circuit boards](./building-artie-main.md#get-the-circuit-boards)
+* [Circuit Board](./electrical-schematics/controller-module/REVISIONS.md) - see [procuring the circuit boards](https://github.com/ArtieBots/Artie/blob/main/docs/building/building-artie-main.md#get-the-circuit-boards)
 * [FTDI Breakout Board](https://www.sparkfun.com/products/13263) - NOTE: You do NOT need to cut the trace on the back/solder the jumper.
   The default TTL output for this chip is 3.3V. The jumper on the back just changes the Vout, which we don't use.
     * You'll need some [header pins](https://www.sparkfun.com/products/116) as well (you may as well buy a bunch of these)
@@ -37,9 +37,9 @@ Electrical schematics and datasheets found here: [controller-module](../../elect
 
 ### Head CAN Bus Board
 
-Electrical schematics and datasheets found here: [head-can-bus-board](../../electrical-schematics/head-can-bus-board/REVISIONS.md)
+Electrical schematics and datasheets found here: [head-can-bus-board](./electrical-schematics/head-can-bus-board/REVISIONS.md)
 
-* [Circuit Board](../../electrical-schematics/head-can-bus-board/REVISIONS.md) - see [procuring the circuit boards](./building-artie-main.md#get-the-circuit-boards)
+* [Circuit Board](./electrical-schematics/head-can-bus-board/REVISIONS.md) - see [procuring the circuit boards](https://github.com/ArtieBots/Artie/blob/main/docs/building/building-artie-main.md#get-the-circuit-boards)
 * 4x [CAN Modules](https://modtronix.com/product/im1can/) - TODO: product code
 * 2x [2x20 Ribbon Cables](https://www.sparkfun.com/products/13028) for connecting to Jetsons.
 * 2x [Female 40 pin headers](https://www.sparkfun.com/products/13054)
@@ -51,7 +51,7 @@ Electrical schematics and datasheets found here: [head-can-bus-board](../../elec
 
 ### SWD Board
 
-Electrical schematics and datasheets found here: [swd-board](../../electrical-schematics/swd-board/REVISIONS.md)
+Electrical schematics and datasheets found here: [swd-board](./electrical-schematics/swd-board/REVISIONS.md)
 
 * 4x [CD74HC237 Demux Chip](https://www.digikey.com/en/products/detail/texas-instruments/CD74HC237E/1506851) -
   for demuxing RESET line to each chip.
@@ -72,7 +72,7 @@ Electrical schematics and datasheets found here: [swd-board](../../electrical-sc
 
 ### Head Power Rail
 
-Electrical schematics and datasheets found here: [head-power-rail](../../electrical-schematics/head-power-rail/REVISIONS.md)
+Electrical schematics and datasheets found here: [head-power-rail](./electrical-schematics/head-power-rail/REVISIONS.md)
 
 * [12V Power Supply](https://www.digikey.com/en/products/detail/nte-electronics-inc/57-12D-10000-4/11651848)
 * [Barrel jack](https://www.digikey.com/en/products/detail/globtek-inc/JACK-C-PC-10A-RA-R/8597889)
@@ -101,7 +101,7 @@ Electrical schematics and datasheets found here: [head-power-rail](../../electri
 
 ### Head Sensor Board
 
-Electrical schematics and datasheets found here: [head-sensor-board](../../electrical-schematics/head-sensor-board/REVISIONS.md)
+Electrical schematics and datasheets found here: [head-sensor-board](./electrical-schematics/head-sensor-board/REVISIONS.md)
 
 * [Temperature/Pressure/Humidity Sensor](https://www.adafruit.com/product/2652)
 * [6 DOF IMU](https://www.adafruit.com/product/4692)
@@ -113,24 +113,24 @@ Electrical schematics and datasheets found here: [head-sensor-board](../../elect
 
 ### Neural Module - Eyes
 
-Electrical schematics and datasheets found here: [neural-node-eyes](../../electrical-schematics/neural-node-eyes/REVISIONS.md)
+Electrical schematics and datasheets found here: [neural-node-eyes](./electrical-schematics/neural-node-eyes/REVISIONS.md)
 
 * [Jetson Nano Devkit](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-nano/)
 * [Micro SD Card](https://www.adafruit.com/product/2693)
 
 ### Eye Assembly (x2)
 
-Electrical schematics and datasheets found here: [camera-carrier-board](../../electrical-schematics/camera-carrier-board/REVISIONS.md)
+Electrical schematics and datasheets found here: [camera-carrier-board](./electrical-schematics/camera-carrier-board/REVISIONS.md)
 
-* [Cicuit Board](../../electrical-schematics/camera-carrier-board/REVISIONS.md)
+* [Cicuit Board](./electrical-schematics/camera-carrier-board/REVISIONS.md)
 * 2x [Raspberry Pi Camera Module (v2.x)](https://www.adafruit.com/product/3099) - one each eye
 * 2x [Hobby Micro Servo with JST connectors](https://www.adafruit.com/product/4326) - one each eye
 
 ### Eyebrow Assembly
 
-Electrical schematics and datasheets found here: [eyebrows](../../electrical-schematics/eyebrows/REVISIONS.md)
+Electrical schematics and datasheets found here: [eyebrows](./electrical-schematics/eyebrows/REVISIONS.md)
 
-* 1x [Circuit board](../../electrical-schematics/eyebrows/REVISIONS.md) - See [procuring circuit boards](./building-artie-main.md#get-the-circuit-boards)
+* 1x [Circuit board](./electrical-schematics/eyebrows/REVISIONS.md) - See [procuring circuit boards](https://github.com/ArtieBots/Artie/blob/main/docs/building/building-artie-main.md#get-the-circuit-boards)
 * 2x [1.14" Color LCD Display](https://www.waveshare.com/product/pico-lcd-1.14.htm)
 * 2x [Raspberry Pi Pico](https://www.adafruit.com/product/5525)
 * Ribbon Cable:
@@ -146,7 +146,7 @@ Electrical schematics and datasheets found here: [eyebrows](../../electrical-sch
 
 ### Neural Module - Ears
 
-Electrical schematics and datasheets found here: [neural-node-ears](../../electrical-schematics/neural-node-ears/REVISIONS.md)
+Electrical schematics and datasheets found here: [neural-node-ears](./electrical-schematics/neural-node-ears/REVISIONS.md)
 
 * [Jetson Nano Devkit](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-nano/)
 * [Micro SD Card](https://www.adafruit.com/product/2693)
@@ -154,7 +154,7 @@ Electrical schematics and datasheets found here: [neural-node-ears](../../electr
 
 ### Mouth Assembly
 
-Electrical schematics and datasheets found here: [mouth](../../electrical-schematics/mouth/REVISIONS.md)
+Electrical schematics and datasheets found here: [mouth](./electrical-schematics/mouth/REVISIONS.md)
 
 * [Speaker](https://www.adafruit.com/product/1314)
 * [2" Color LCD Display](https://www.waveshare.com/pico-lcd-2.htm)
