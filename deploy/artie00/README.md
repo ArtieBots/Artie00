@@ -28,7 +28,7 @@ artie00/
 Before installing, you need to update the dependencies to pull in `artie-base`:
 
 ```bash
-cd artie00/deploy/artie00
+cd deploy/artie00
 helm dependency update
 ```
 
