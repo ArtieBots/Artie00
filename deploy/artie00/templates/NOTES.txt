@@ -16,4 +16,4 @@ To view logs from the API server:
 
   kubectl logs -l app.kubernetes.io/name=artie --namespace {{ .Values.namespace }}
 
-For more information, visit: https://github.com/MaxStrange/Artie
+For more information, visit: https://github.com/ArtieBots/Artie

@@ -16,8 +16,7 @@ version: 2.1
 #
 # The amd64-then-arm64 ordering is internal to this repository: the drivers are arm64
 # images that embed firmware built by amd64-only Pico builder images, so the firmware
-# artifacts are handed from the first job to the second through the workspace. That
-# handoff used to span the whole monorepo; now it is one component's business.
+# artifacts are handed from the first job to the second through the workspace.
 
 executors:
   ubuntu-executor:
