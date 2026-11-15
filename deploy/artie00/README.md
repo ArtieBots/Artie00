@@ -7,7 +7,7 @@ chart.
 
 ## How it fits with artie-base
 
-`artie00` and `artie-base` are two **separate Helm releases**, installed side by side in
+`artie00` and `artie-base` are two separate Helm releases, installed side by side in
 the same namespace. `artie00` is *not* a subchart of `artie-base`, and it has no chart
 dependencies: there is no `helm dependency update` step and no `charts/` directory. Keeping
 them separate lets each chart live and version with the component that owns it, ArDK for
