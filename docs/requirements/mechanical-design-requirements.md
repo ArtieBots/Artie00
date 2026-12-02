@@ -4,7 +4,7 @@
 
 Terms such as *Artie type* are defined in the [glossary](https://github.com/ArtieBots/Artie/blob/main/docs/requirements/README.md#glossary).
 
-Artie00 is our first complete, working Artie. He serves as a reference for how to work with the Artie Framework and as a jumping off point for anyone who wants a custom Artie. Artie00 is a full-term newborn male(?).
+Artie00 is our first complete, working Artie. He serves as a reference for how to work with the Artie Framework and as a jumping off point for anyone who wants a custom Artie. Artie00 is a full-term newborn male.
 
 TODO: Tie requirements in this section (as appropriate) to the Artie research papers document.
 
