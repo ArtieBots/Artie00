@@ -26,3 +26,5 @@ TODO:
 * Muscles (how many? How many can be activated at the same time?)
 * Heat tolerances
   * Cooling mechanisms?
+
+[Back to Electronics Design](../contributing/electronic-design.md) | [All requirements](https://github.com/ArtieBots/Artie/blob/main/docs/requirements/README.md)
