@@ -23,3 +23,5 @@ TODO:
 * Soft robotics components
   * Face/skin
   * Tongue, mouthparts, vocal apparatus
+
+[Back to Mechanical Design](../contributing/mechanical-design.md) | [All requirements](https://github.com/ArtieBots/Artie/blob/main/docs/requirements/README.md)

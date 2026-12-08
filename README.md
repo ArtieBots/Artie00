@@ -1,7 +1,7 @@
 # Artie00
 
 **Artie00 is in significant flux right now and will change dramatically from what's in this repo right now**
-See the [research roadmap](https://github.com/ArtieBots/Artie/blob/main/docs/contributing/research-roadmap.md).
+See the [research roadmap](https://github.com/ArtieBots/Artie/blob/main/docs/research/projects/README.md#roadmap).
 
 Artie00 - an Artie that simulates a newborn infant.
 
