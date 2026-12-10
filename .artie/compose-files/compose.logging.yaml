@@ -7,6 +7,17 @@ services:
   log-collector:
     container_name: logging-itest-log-collector
     image: ${LOG_COLLECTOR_TEST_IMAGE}
+    # Healthy once Fluent Bit accepts connections. Services that log wait for this:
+    # artie_logging drops records it cannot send, so anything logged before the collector
+    # listens - such as a driver's start-up lines, which the tests look for - is lost.
+    # start_interval polls quickly while starting; afterwards a slow interval keeps the
+    # probe connections from cluttering the collector's own log.
+    healthcheck:
+      test: ["CMD", "bash", "-c", "</dev/tcp/127.0.0.1/5170"]
+      interval: 60s
+      timeout: 2s
+      start_period: 60s
+      start_interval: 1s
     expose:
       - 5170
     networks:
@@ -17,7 +28,8 @@ services:
     container_name: logging-itest-service-broker
     image: ${ARTIE_SERVICE_BROKER_TEST_IMAGE}
     depends_on:
-      - log-collector
+      log-collector:
+        condition: service_healthy
     expose:
       - 18864
     networks:
@@ -33,8 +45,10 @@ services:
     command: python -m src.main /conf/mcu-fw.elf --port 18863
     container_name: logging-itest-eyebrows-driver
     depends_on:
-      - log-collector
-      - artie-service-broker
+      log-collector:
+        condition: service_healthy
+      artie-service-broker:
+        condition: service_started
     image: ${EYEBROWS_TEST_IMAGE}
     expose:
       - 18863
@@ -53,9 +67,12 @@ services:
     container_name: logging-itest-api-server
     image: ${ARTIE_API_SERVER_TEST_IMAGE}
     depends_on:
-      - eyebrows-driver
-      - log-collector
-      - artie-service-broker
+      eyebrows-driver:
+        condition: service_started
+      log-collector:
+        condition: service_healthy
+      artie-service-broker:
+        condition: service_started
     expose:
       - 8782
     networks:
