@@ -150,6 +150,27 @@ jobs:
       - store_artifacts:
           path: testlog-sanity.txt
 
+  # The driver integration tests, plus the telemetry, logging and metrics integration
+  # tests: those exercise ArDK's collectors, but need a real driver to collect from, so
+  # they live here rather than in ArDK (which does not depend on Artie00).
+  test-integration:
+    executor: arm-executor
+    steps:
+      - checkout
+      - attach_workspace:
+          at: ~/
+      - setup
+      - artie_tool_args
+      - run:
+          name: Run Integration Tests
+          command: |
+            artie-tool test all-integration $ATOOL_ARGS --docker-logs --nprocs 1 --output testlog-integration.txt --test-timeout-s 300 --junit-xml junit-results/integration.xml
+          no_output_timeout: 15m
+      - store_test_results:
+          path: junit-results
+      - store_artifacts:
+          path: testlog-integration.txt
+
   # Needs no credentials, so it runs on every branch and pull request.
   check-chart:
     docker:
@@ -202,6 +223,12 @@ workflows:
           requires:
             - assemble-manifests
       - test-sanity:
+          filters: *main-only
+          context:
+            - docker-hub
+          requires:
+            - assemble-manifests
+      - test-integration:
           filters: *main-only
           context:
             - docker-hub
